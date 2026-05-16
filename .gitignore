@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Models & Data (Ignore generated models to keep repo clean)
+backend/models/
+*.joblib
+*.pkl
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
